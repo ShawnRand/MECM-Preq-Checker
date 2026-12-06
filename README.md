@@ -6,6 +6,13 @@ Scans Windows Server 2016/2019/2022/2025 Standard/Datacenter (64-bit);
 Server Core is accepted only for DP. Client-OS DPs are outside this tool's scope.
 The explicit ConfigMgr profile defaults to **2609**; select your actual release.
 
+## Dashboard preview
+
+The offline HTML5 report includes status counts, search, status filtering and
+print/PDF support. This screenshot uses fictional demo findings, not a live scan.
+
+![MECM prerequisite dashboard showing Pass, Fail, Warning and Error findings](docs/images/dashboard-report.png)
+
 ## Usage
 
 Keep the script and module together. Run from an **elevated PowerShell session**:
