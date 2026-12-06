@@ -1,0 +1,7 @@
+# Generated reports can contain infrastructure details.
+*.html
+*.htm
+Mecm-Prerequisites.json
+Reports/
+testResults.xml
+TestResults/
